@@ -2,6 +2,8 @@
 This is just a silly, simple project showing, how one could visualize Sorting algorithms using Processing.
 Inspired by thousands of YouTube videos showing essentially the same thing... And I wanted to do something like that myself...
 
+# [Downloads](https://github.com/ThexXTURBOXx/SortingVisualizer/releases)
+
 # Controls
 ## General
 | Key | Action |
