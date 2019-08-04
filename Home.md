@@ -30,3 +30,16 @@ Inspired by thousands of YouTube videos showing essentially the same thing... An
 # Also interesting and may be added in the future:
 ## [Miracle Sort](https://www.reddit.com/r/ProgrammerHumor/comments/ba55q2/i_present_you_the_miracle_sort/)
 Miracle Sort could also be called "Quantum Bogo Sort", because it basically just waits, that a miracle happens. Like e.g. a [Geomagnetic Sun storm](https://en.wikipedia.org/wiki/Geomagnetic_storm) hitting the internals of the computer and swapping bits, so that the array is all of a sudden sorted.
+
+## Non-comparison sorts
+| Algorithm | Worst case run time | Average case run time | Best case run time | in place (in situ) | stable |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Bucket Sort](https://en.wikipedia.org/wiki/Bucket_sort) | θ(n^2) | θ(n) | - |  | ✓ |
+| [Counting Sort](https://en.wikipedia.org/wiki/Counting_sort) | θ(n+r) | θ(n+r) | - |  | ✓ |
+| [Radix Sort](https://en.wikipedia.org/wiki/Radix_sort) | θ(d (n+k)) | θ(d (n+k)) | - |  | ✓ |
+What those symbols mean:
+| Symbol | Meaning |
+| --- | --- |
+| r | Maximum of the value range |
+| d | Number of the largest number's digits |
+| k | k-adic numbers |
