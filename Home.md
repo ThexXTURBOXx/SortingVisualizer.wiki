@@ -37,7 +37,9 @@ Miracle Sort could also be called "Quantum Bogo Sort", because it basically just
 | [Bucket Sort](https://en.wikipedia.org/wiki/Bucket_sort) | θ(n^2) | θ(n) | - |  | ✓ |
 | [Counting Sort](https://en.wikipedia.org/wiki/Counting_sort) | θ(n+r) | θ(n+r) | - |  | ✓ |
 | [Radix Sort](https://en.wikipedia.org/wiki/Radix_sort) | θ(d (n+k)) | θ(d (n+k)) | - |  | ✓ |
+
 What those symbols mean:
+
 | Symbol | Meaning |
 | --- | --- |
 | r | Maximum of the value range |
